@@ -24,6 +24,11 @@ gruppo.
 Nello stesso bot c'è anche `/unsplash`: prende una foto a caso e ci scrive
 sopra il testo che gli dai, in stile citazione motivazionale.
 
+E c'è `ImageCheck`, spento di default: quando il proprietario del clone lo
+accende da `/modules`, rispondendo a una foto con `/fonte` il bot cerca copie
+di quella foto online, e con `/ai` dice quanto è probabile che sia generata
+dall'intelligenza artificiale.
+
 ## Prima di iniziare
 
 - Si usa in **gruppi e supergruppi**.
@@ -67,6 +72,13 @@ vuole la barra.
 | `/dick1h30m` in risposta a un media | Come sopra, con il tempo che indichi tu | tutti | Gruppo |
 | `/unsplash testo` | Manda una foto a caso con sopra il tuo testo, il tuo nome e il tuo username | tutti | Gruppo e privato |
 | `/unsplash` in risposta a un messaggio | Come sopra, ma prende il testo e il nome dal messaggio a cui rispondi | tutti | Gruppo e privato |
+| `/fonte` in risposta a una foto | Cerca copie di quella foto online e manda fino a 5 link alle pagine che la ospitano | tutti | Gruppo e privato |
+| `/ai` in risposta a una foto | Dice quanto è probabile che la foto sia generata dall'AI, con la percentuale | tutti | Gruppo e privato |
+
+`/fonte` e `/ai` funzionano anche scritti nella didascalia della foto, senza
+rispondere a un messaggio, e accettano le foto mandate come file (quelle non
+vengono ricompresse da Telegram). Sono una funzione del bot, `ImageCheck`, che
+parte spenta: il proprietario del clone deve accenderla da `/modules`.
 
 ### Per gli admin del gruppo
 
@@ -165,3 +177,18 @@ didascalia o rispondendo al media con `/dick`.
 Una foto a caso presa da Unsplash, diversa ogni volta. Il testo viene scritto
 sopra in maiuscolo, con sotto il nome di chi lo ha chiesto o di chi ha
 scritto il messaggio a cui rispondi.
+
+### `/fonte` e `/ai` sono affidabili?
+
+Sono indizi, non prove.
+
+- `/fonte` non può dire che una foto è **originale**. Può solo dire che non ne
+  ha trovate copie online, oppure quante pagine la ospitano. Google non dà la
+  data del primo ritrovamento, quindi non puoi sapere chi l'ha pubblicata
+  prima.
+- `/ai` dà una probabilità, non una certezza: sopra l'80% il bot dice che è
+  molto probabilmente generata dall'AI, sotto il 20% che è molto
+  probabilmente una foto vera, in mezzo che non lo sa.
+- Telegram ricomprime le foto e cancella i metadati (EXIF, C2PA), quindi il
+  bot non può controllare i dati di scatto: guarda solo i pixel.
+- Per funzionare manda la foto ai server di Google (Vision) e di Sightengine.
