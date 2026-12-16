@@ -321,6 +321,15 @@ the right command is written there.
 Yes, while the bookings are still open. Type the booking command again and
 select the chat.
 
+### I renamed my group, the list still shows the old name
+
+The name on the list follows the chat's current name by itself, font and
+emoji changes included: there is no need to remove and rebook the chat. The
+new name appears from the next published list; lists already sent are not
+edited. Only a custom name stays fixed, typed with `#prenota <name>` or by a
+manager with `/add <chat_id> [name]`: to go back to the group's own name,
+remove the booking and book again without a name.
+
 ### The post never arrived in my group
 
 In order: the bot is still an administrator, it still has **Delete messages**

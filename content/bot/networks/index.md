@@ -329,6 +329,15 @@ prenotazioni: il comando giusto è scritto lì.
 Sì, finché le prenotazioni sono aperte. Riscrivi il comando di prenotazione e
 riseleziona la chat.
 
+### Ho cambiato nome al gruppo, la lista mostra ancora quello vecchio
+
+Il nome in lista segue da solo il nome attuale della chat, anche se cambi il
+font o le emoji: non serve togliere e rimettere la prenotazione. Il nuovo nome
+compare dalla prossima lista pubblicata; le liste già inviate non vengono
+modificate. Resta fisso solo un nome personalizzato, scritto con
+`#prenota <nome>` o da un manager con `/add <chat_id> [nome]`: per tornare al
+nome del gruppo, togli la prenotazione e rifalla senza nome.
+
 ### Il post non arriva nel mio gruppo
 
 Nell'ordine: il bot è ancora amministratore, ha ancora **Elimina messaggi** e
