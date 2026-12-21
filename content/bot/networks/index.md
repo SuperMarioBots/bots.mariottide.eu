@@ -255,6 +255,11 @@ destinazione, perché una chat che è sorgente e destinazione insieme
 ricopierebbe i propri post all'infinito. Una chat che ha già un ruolo resta
 com'è anche se togli e rimetti il bot.
 
+Se togli una sorgente con **➖ Rimuovi Canale** o con `/disablesourcetopic`,
+la chat torna destinazione: il bot è ancora lì, quindi ricomincia a ricevere
+i post (o resta in attesa, se **Modalità approvazione** è accesa). `/delchat`
+invece toglie la chat del tutto, qualunque ruolo avesse.
+
 Il menu di questa modalità è tutto a interruttori, che si accendono e
 spengono toccandoli:
 
@@ -295,7 +300,7 @@ per farlo uscire.
 | `/enabletopic <chat_id> <topic_id>` | Attiva un topic come destinazione | manager | ovunque |
 | `/disabletopic <chat_id> <topic_id>` | Disattiva quel topic | manager | ovunque |
 | `/enablesourcetopic <chat_id> <topic_id>` | Attiva un topic come sorgente | manager | ovunque |
-| `/disablesourcetopic <chat_id> <topic_id>` | Disattiva quel topic sorgente | manager | ovunque |
+| `/disablesourcetopic <chat_id> <topic_id>` | Disattiva quel topic sorgente, che torna destinazione | manager | ovunque |
 | `/forward` | In risposta a un messaggio nella sorgente, lo manda subito in tutte le destinazioni | manager, oppure chiunque possa postare nel canale sorgente | chat sorgente |
 | `/escilo <chat_id> [messaggio]` | Fa uscire il bot dalla chat. Se aggiungi del testo, il bot lo scrive prima di uscire | manager | ovunque |
 | `/addadmin <userid o @username>` | Aggiunge un amministratore. Funziona anche in risposta a un messaggio inoltrato dal bot | superuser | ovunque |

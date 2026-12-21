@@ -249,6 +249,11 @@ and stops being a destination, because a chat that is source and destination
 at once would copy its own posts forever. A chat that already has a role is
 left as it is, even if you remove the bot and add it back.
 
+Removing a source with **➖ Remove channel** or `/disablesourcetopic` turns
+the chat back into a destination: the bot is still there, so it starts
+receiving posts again (or waits for approval, if **Approval mode** is on).
+`/delchat` instead drops the chat entirely, whatever role it had.
+
 The menu for this mode is all toggles, which flip when you tap them:
 
 | Toggle | What it changes |
@@ -288,7 +293,7 @@ the bot** to make it leave.
 | `/enabletopic <chat_id> <topic_id>` | Turns a topic into a destination | manager | anywhere |
 | `/disabletopic <chat_id> <topic_id>` | Turns that topic off | manager | anywhere |
 | `/enablesourcetopic <chat_id> <topic_id>` | Turns a topic into a source | manager | anywhere |
-| `/disablesourcetopic <chat_id> <topic_id>` | Turns that source topic off | manager | anywhere |
+| `/disablesourcetopic <chat_id> <topic_id>` | Turns that source topic off; it becomes a destination again | manager | anywhere |
 | `/forward` | Replying to a message in the source, sends it to every destination right away | manager, or anyone who can post in the source channel | source chat |
 | `/escilo <chat_id> [message]` | Makes the bot leave the chat. Add text and the bot posts it before leaving | manager | anywhere |
 | `/addadmin <userid or @username>` | Adds an administrator. Works as a reply to a message the bot relayed too | superuser | anywhere |
